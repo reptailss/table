@@ -1,0 +1,29 @@
+import React from 'react';
+
+export const InfoIconSvg = ({
+	color = 'currentColor',
+							}:{
+	color?: string,
+}) => {
+	return (
+		<svg
+			xmlns="http://www.w3.org/2000/svg"
+			width={25}
+			height={25}
+			fill="none"
+			viewBox="0 0 24 24"
+		>
+			<path
+				fill={color}
+				d="M12 17.75a.75.75 0 0 0 .75-.75v-6a.75.75 0 0 0-1.5 0v6c0 .414.336.75.75.75ZM12 7a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"
+			/>
+			<path
+				fill={color}
+				fillRule="evenodd"
+				d="M1.25 12C1.25 6.063 6.063 1.25 12 1.25S22.75 6.063 22.75 12 17.937 22.75 12 22.75 1.25 17.937 1.25 12ZM12 2.75a9.25 9.25 0 1 0 0 18.5 9.25 9.25 0 0 0 0-18.5Z"
+				clipRule="evenodd"
+			/>
+		</svg>
+	);
+};
+

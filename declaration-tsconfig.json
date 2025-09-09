@@ -1,0 +1,128 @@
+{
+  "compilerOptions": {
+    "outDir": "./dist",
+    "module": "ESNext",
+    "target": "es5",
+    "jsx": "react-jsx",
+    "allowJs": true,
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "noUnusedLocals": false,
+    "noImplicitAny": false,
+    "noUnusedParameters": false,
+    "downlevelIteration": true,
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "useDefineForClassFields": true,
+    "allowImportingTsExtensions": false,
+    "isolatedModules": true,
+    "noEmit": false,
+    "rootDir": ".",
+    "sourceMap": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "baseUrl": ".",
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "resolveJsonModule": true,
+    "declarationDir": "dist/types",
+    "preserveConstEnums": true,
+    "checkJs": false,
+    "types": [
+      "node"
+    ],
+    "paths": {
+      "@columns/*": [
+        "src/columns/*"
+      ],
+      "@table/*": [
+        "src/table/*"
+      ],
+      "@screens/*": [
+        "src/screens/*"
+      ],
+      "@render/*": [
+        "src/render/*"
+      ],
+      "@row/*": [
+        "src/row/*"
+      ],
+      "@fields/*": [
+        "src/fields/*"
+      ],
+      "@client/*": [
+        "src/client/*"
+      ],
+      "@context/*": [
+        "src/context/*"
+      ],
+      "@sortable/*": [
+        "src/sortable/*"
+      ],
+      "@searcher/*": [
+        "src/searcher/*"
+      ],
+      "@pageable/*": [
+        "src/pageable/*"
+      ],
+      "@translations/*": [
+        "src/translations/*"
+      ],
+      "@groupsManager/*": [
+        "src/groupsManager/*"
+      ],
+      "@operations/*": [
+        "src/operations/*"
+      ],
+      "@customColumns/*": [
+        "src/customColumns/*"
+      ],
+      "@templates/*": [
+        "src/templates/*"
+      ],
+      "@exports/*": [
+        "src/exports/*"
+      ],
+      "@selectedRows/*": [
+        "src/selectedRows/*"
+      ],
+      "@contextData/*": [
+        "src/contextData/*"
+      ],
+      "@selectedGroups/*": [
+        "src/selectedGroups/*"
+      ],
+      "@docs/*": [
+        "src/docs/*"
+      ],
+      "@sx": [
+        "src/client/system/sx/index.ts"
+      ]
+    },
+    "plugins": [
+      {
+        "transform": "typescript-transform-paths"
+      },
+      {
+        "transform": "typescript-transform-paths",
+        "afterDeclarations": true
+      }
+    ]
+  },
+  "include": ["src"],
+  "exclude": ["src/dev"],
+  "ts-node": {
+    "compilerOptions": {
+      "module": "CommonJS"
+    }
+  }
+}

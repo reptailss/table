@@ -1,0 +1,1 @@
+export type AlignmentNodeDocTemplateGenerator = 'left' | 'right' | 'center' | 'justify'
